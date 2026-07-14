@@ -1,0 +1,3 @@
+real_coef=18.3920
+clustered_pval=0.0000
+permutation_pval=0.2060

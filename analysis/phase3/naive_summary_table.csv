@@ -1,0 +1,11 @@
+,Control,Treatment
+n_districts,59.0,572.0
+inst_births_nfhs4,66.94,72.7
+inst_births_nfhs5,92.11,88.28
+change_inst_births,25.18,15.58
+insurance_nfhs4,35.76,21.71
+insurance_nfhs5,38.21,38.62
+change_insurance,2.44,16.9
+oop_nfhs4,4357.07,2651.81
+oop_nfhs5,3420.97,3493.55
+change_oop,-936.1,841.74

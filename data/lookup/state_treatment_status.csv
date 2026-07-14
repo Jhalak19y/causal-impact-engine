@@ -1,0 +1,38 @@
+State,Group,PMJAY_Adoption_Year,Notes
+Andaman & Nicobar Island,Treatment,2018,Adopted at national launch
+Andhra Pradesh,Treatment,2018,Adopted at national launch
+Arunachal Pradesh,Treatment,2018,Adopted at national launch
+Assam,Treatment,2018,Adopted at national launch
+Bihar,Treatment,2018,Adopted at national launch
+Chandigarh,Treatment,2018,Adopted at national launch
+Chhattisgarh,Treatment,2018,Adopted at national launch
+Dadra & Nagar Haveli,Treatment,2018,Adopted at national launch
+Daman & Diu,Treatment,2018,Adopted at national launch
+Goa,Treatment,2018,Adopted at national launch
+Gujarat,Treatment,2018,Adopted at national launch
+Haryana,Treatment,2018,Adopted at national launch
+Himachal Pradesh,Treatment,2018,Adopted at national launch
+Jammu & Kashmir,Treatment,2018,Adopted at national launch
+Jharkhand,Treatment,2018,Adopted at national launch
+Karnataka,Treatment,2018,Adopted at national launch
+Kerala,Treatment,2019,Joined Nov 2019 despite having own scheme -- include but flag for robustness check
+Ladakh,Treatment,2018,Adopted at national launch (part of J&K at launch; UT formed later)
+Lakshadweep,Treatment,2018,Adopted at national launch
+Madhya Pradesh,Treatment,2018,Adopted at national launch
+Maharashtra,Treatment,2018,Adopted at national launch
+Manipur,Treatment,2018,Adopted at national launch
+Meghalaya,Treatment,2018,Adopted at national launch
+Mizoram,Treatment,2018,Adopted at national launch
+Nagaland,Treatment,2018,Adopted at national launch
+Puducherry,Treatment,2018,Adopted at national launch
+Punjab,Treatment,2018,Adopted at national launch
+Rajasthan,Treatment,2018,Adopted at national launch
+Sikkim,Treatment,2018,Adopted at national launch
+Tamil Nadu,Treatment,2018,Adopted at national launch
+Tripura,Treatment,2018,Adopted at national launch
+Uttar Pradesh,Treatment,2018,Adopted at national launch
+Uttarakhand,Treatment,2018,Adopted at national launch
+Telangana,Excluded,2021,"Opted out at launch then rejoined May 2021 -- exposure timing overlaps NFHS-5 window; exclude from main analysis, use only in robustness check"
+NCT of Delhi,Control,2025,No PM-JAY exposure during NFHS-5 window (2019-21); joined April 2025
+Odisha,Control,2025,No PM-JAY exposure during NFHS-5 window; ran own scheme (BSKY); joined Jan 2025
+West Bengal,Control,2026,No PM-JAY exposure during NFHS-5 window; ran own scheme; joined June 2026

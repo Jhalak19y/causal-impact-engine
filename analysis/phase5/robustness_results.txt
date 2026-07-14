@@ -1,0 +1,3 @@
+Placebo outcome (electricity) DiD: 17.54, p=0.8009
+Permutation test p-value for insurance coverage: 0.2770
+Real insurance coverage DiD: 14.46, parametric p=0.0178
